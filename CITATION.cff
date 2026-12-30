@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or classification mapping, please cite the accompanying article."
+type: software
+title: "Code and Product-Class Mapping for Public-Data Screening of Medicare Part B Spending Surges"
+authors:
+  - family-names: "Mirza"
+    given-names: "Ali"
+    affiliation: "University of Connecticut School of Medicine"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/thisisalimirza/medicare-partb-surge-screening"
