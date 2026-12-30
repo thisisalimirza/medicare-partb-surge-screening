@@ -1,5 +1,7 @@
 # Code Churn and Review Burden in Public-Data Screening of Medicare Part B Spending Surges
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25805860.svg)](https://doi.org/10.5281/zenodo.25805860)
+
 Analysis scripts and deterministic HCPCS-to-product-class mapping accompanying:
 
 > Mirza A. Code Churn and Review Burden in Public-Data Screening of Medicare Part B Spending Surges. Working paper, 2026.
@@ -50,3 +52,7 @@ The author used Claude Opus 5.5 to assist with writing and debugging analysis co
 ## License
 
 Code is released under the MIT License (`LICENSE`).
+
+## Citation
+
+Mirza A. Code and Product-Class Mapping for Public-Data Screening of Medicare Part B Spending Surges (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25805860

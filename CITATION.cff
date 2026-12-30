@@ -10,3 +10,4 @@ version: "1.0.0"
 date-released: "2026-12-30"
 license: MIT
 repository-code: "https://github.com/thisisalimirza/medicare-partb-surge-screening"
+doi: 10.5281/zenodo.25805860
