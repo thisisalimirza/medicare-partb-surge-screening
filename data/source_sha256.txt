@@ -1,0 +1,13 @@
+# CMS Medicare Physician & Other Practitioners - by Geography and Service (2019-2024)
+# Source: https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-geography-and-service
+13ee2fc4ab3ecfc585309b057ab17aedc1a095434e8f2dfa789a476da4dd9790  MUP_PHY_R21_P04_V10_D19_Geo.csv
+3aa08588d517cceb8c8fdc0cf8e2b851855480681c195bc200f586fd775dfcba  MUP_PHY_R22_P05_V10_D20_Geo.csv
+a231a2df9a5466018d11336d32bc56d861053396cc290762bf84d3009565e0d5  MUP_PHY_R23_P05_V10_D21_Geo.csv
+6df39f6ec94223fb4f3eeb9bc6618cbf7c36792f1e484b58017ab78d9c48f162  MUP_PHY_R24_P05_V10_D22_Geo.csv
+0b569cf2b66f84ebd6efacb3018b1f6f70cbda4c8ee27565ce7d983726b0f06d  MUP_PHY_R25_P05_V20_D23_Geo.csv
+c26956788333d03c0080017121c19e8e4d9990e9fa8ff385d7e1a2849c45074a  MUP_PHY_R26_P05_V10_D24_Geo.csv
+
+# CMS Physician/Supplier Procedure Summary (2024-2025)
+# Source: https://data.cms.gov/summary-statistics-on-use-and-payments/physiciansupplier-procedure-summary
+a9ad21a543aee0bfee88780b004e2d1cd758ce770a104c963cb5a7700b22a365  PSPS_2024.csv
+a33de4116f3c711b839a5493622178781a7850d761e86360d32d49615ad816ad  PSPS_2025.csv
